@@ -20,7 +20,7 @@ Session Management: Manage multiple "rats" (Remote Access Terminals) from a sing
 
 Stealth & Resilience: Encrypted traffic patterns and fallback relays ensure the monitoring process remains undisrupted.
 
-3. 🔧 Advanced Utility
+# 3. 🔧 Advanced Utility
 File Management: Upload/download files directly via chat.
 
 Screen Capture: Request instant screenshots of the host machine.
@@ -28,13 +28,16 @@ Screen Capture: Request instant screenshots of the host machine.
 Clipboard Access: Retrieve clipboard contents remotely.
 
 🛠️ Installation & Setup
-bash
+
 # Clone the repository
+```bash
 git clone https://your-repo/spyk3-bolt-v0.1.9.git
 cd spyk3-bolt-v0.1.9
-
+```
 # Install dependencies
+```bash
 pip install -r requirements.txt  # or npm install (depending on stack)
+```
 Configuration
 Edit the .env or config.yaml file to enable your preferred platforms:
 
@@ -73,6 +76,7 @@ spyk3-bolt-v0.1.9 is intended for authorized administration, red teaming with ex
 
 
 # How to clone the repo
+
 ```bash
 git clone https://github.com/Iankulani/spyk3-bolt-v0.1.9.git
 cd spyk3-bolt-v0.1.9
